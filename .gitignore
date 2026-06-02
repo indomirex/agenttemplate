@@ -1,0 +1,19 @@
+# Node
+node_modules/
+dist/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+backend.log
+
+# RAG
+chroma_db/
+
+# OS
+.DS_Store
+Thumbs.db
